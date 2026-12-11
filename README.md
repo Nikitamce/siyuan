@@ -1,3 +1,8 @@
+> [!TIP]
+> **Документация SiYuan на русском · PDF**
+>
+> [📘 Открыть руководство пользователя](docs/pdf/user-guide-ru.pdf) · [📗 Открыть документацию разработчика](docs/pdf/developer-guide-ru.pdf)
+
 <p align="center">
 <img alt="SiYuan" src="https://b3log.org/images/brand/siyuan-128.png">
 <br>
